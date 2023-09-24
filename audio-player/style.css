@@ -2,12 +2,57 @@
     background-color: rgb(40, 35, 42);
     color: rgb(124, 231, 42);
     font-size: 24px;
+    margin: 0;
+    padding: 0;
 }
-/* .logo {
-    width: 100px;
-    color: white;
-} */
+html, 
+body, 
+.container {
+    /* display: flex; */
+    height: 100%;
+    overflow: hidden;
+}
+.container {
+    width: 600px;
+    margin: 0 auto;
+}
+.player {
+    box-sizing: border-box;
+    min-height: 100%;
+    padding-bottom: 100px;
+}
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: bottom;
+    align-items: center;
+    height: 90px;
+    margin-top: -90px;
+    padding: 1% 5%;
+}
+.background-footer {
+    background-color: rgb(66, 60, 69);
+    color: #fff;
+}
+.footer-github,
+.footer-year {
+    text-decoration: none;
+    font-size: 20px;
+}
+.footer-github:hover {
+    cursor: pointer;
+    color: rgb(159, 144, 167);
+    transition: 0.5s;
+}
 #rss {
     fill: #fff;
+    background-color:rgb(66, 60, 69);
     width: 200px;
+    transition: 0.5s;
+}
+#rss:hover {
+    cursor: pointer;
+    fill: rgb(159, 144, 167);
+    transition: 0.5s;
 }
