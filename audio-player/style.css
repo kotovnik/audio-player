@@ -1,5 +1,5 @@
 * {
-    background-color: rgb(40, 35, 42);
+    background-color: rgb(180, 143, 195);
     color: rgb(124, 231, 42);
     font-size: 24px;
     margin: 0;
@@ -22,10 +22,21 @@ body,
     padding-bottom: 100px;
     padding-top: 35%;
 }
-.play,
-.pause {
+.play-btn {
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(./assets/icons/play.png);
     background-color: aqua;
     width: 50px;
+    height: 50px;
+}
+.pause {
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(./assets/icons/pause.png);
+    background-color: blueviolet;
+    width: 50px;
+    height: 50px;
 }
 
 /* FOOTER */

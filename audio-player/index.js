@@ -1,6 +1,6 @@
 "use strict";
 const PLAY = document.querySelector('.play-btn');
-const PAUSE = document.querySelector('.pause-btn');
+// const PAUSE = document.querySelector('.pause-btn');
 const AUDIO = new Audio();
 
 let isPlay = false;
@@ -11,16 +11,17 @@ function playAudio() {
         AUDIO.currentTime = 0;
         AUDIO.play();
         isPlay = true;
+        // PLAY.classList.add('pause');
     } else {
         AUDIO.pause();
-        isPlay = false
+        isPlay = false;
+        // PLAY.classList.remove('pause');
     }
 };
 
-// function pauseAudio() {
-//     AUDIO.pause();
-//     isPlay = false
-// }
-
+function togglePlayPause() {
+    PLAY.classList.toggle('pause');
+}
 PLAY.addEventListener('click', playAudio);
-// PAUSE.addEventListener('click', pauseAudio);
+PLAY.addEventListener('click', togglePlayPause);
+
