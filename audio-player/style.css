@@ -20,7 +20,15 @@ body,
     box-sizing: border-box;
     min-height: 100%;
     padding-bottom: 100px;
+    padding-top: 35%;
 }
+.play,
+.pause {
+    background-color: aqua;
+    width: 50px;
+}
+
+/* FOOTER */
 .footer {
     display: flex;
     flex-direction: row;
@@ -33,6 +41,7 @@ body,
 }
 .background-footer {
     background-color: rgb(66, 60, 69);
+    opacity: 70%;
     color: #fff;
 }
 .footer-github,
