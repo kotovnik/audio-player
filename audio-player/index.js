@@ -83,4 +83,19 @@ function playPrev() {
         AUDIO.play();
     }
 }
+const audioPlayer = document.querySelector(".audio-player-wrapper");
+const timebar = audioPlayer.querySelector('.timebar');
+timebar.addEventListener("click", e => {
+  const timebarWidth = window.getComputedStyle(timebar).width;
+  const timeToSeek = e.offsetX / parseInt(timebarWidth) * AUDIO.duration;
+  AUDIO.currentTime = timeToSeek;
+}, false);
+
+setInterval(() => {
+    const progressBar = audioPlayer.querySelector(".progress");
+    progressBar.style.width = AUDIO.currentTime / AUDIO.duration * 100 + "%";
+    audioPlayer.querySelector(".time .current").textContent = getTimeCodeFromNum(
+        AUDIO.currentTime
+    );
+  }, 500);
 
