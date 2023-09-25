@@ -15,9 +15,28 @@ const COVER1 = './assets/images/prime-circle.jpg';
 const COVER2 = './assets/images/disturbed.jpg';
 const COVER3 = './assets/images/rachel-hardy.jpg';
 
+const TITLE1 = 'Prime Circle';
+const TITLE2 = 'Disturbed';
+const TITLE3 = 'Rachel Hardy';
+
+const TEXT1 = 'Pretty Like The Sun';
+const TEXT2 = 'Uninvited Guest';
+const TEXT3 = 'Jenny Of Oldstones';
+
+const LENGTH1 = '3:32';
+const LENGTH2 = '3:55';
+const LENGTH3 = '3:10';
+
+let LENGTHS = [LENGTH1, LENGTH2, LENGTH3];
+let TEXTS = [TEXT1, TEXT2, TEXT3];
+let TITLES = [TITLE1, TITLE2, TITLE3];
 let SONGS = [SONG1, SONG2, SONG3];
 let COVERS = [COVER1, COVER2, COVER3];
+
 document.getElementById('cover').getElementsByTagName('img')[0].src = COVERS[0];
+const divText = document.querySelector('#text');
+const divTitle = document.querySelector('#title');
+const divLength = document.querySelector('#length');
 
 function playAudio() {
     AUDIO.src = SONGS[playNum];
@@ -48,11 +67,17 @@ function playNext() {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
         document.getElementById('cover').getElementsByTagName('img')[0].src = COVERS[playNum];
+        divText.textContent = TITLES[playNum];
+        divTitle.textContent = TEXTS[playNum];
+        divLength.textContent = LENGTHS[playNum];
+
     } else if (isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
         document.getElementById('cover').getElementsByTagName('img')[0].src = COVERS[playNum];
-        // document.body.appendChild(COVER.src);
+        divText.textContent = TITLES[playNum];
+        divTitle.textContent = TEXTS[playNum];
+        divLength.textContent = LENGTHS[playNum];
         AUDIO.play();
     }
 };
@@ -67,10 +92,16 @@ function playPrev() {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
         document.getElementById('cover').getElementsByTagName('img')[0].src = COVERS[playNum];
+        divText.textContent = TITLES[playNum];
+        divTitle.textContent = TEXTS[playNum];
+        divLength.textContent = LENGTHS[playNum];
     } else if (isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
         document.getElementById('cover').getElementsByTagName('img')[0].src = COVERS[playNum];
+        divText.textContent = TITLES[playNum];
+        divTitle.textContent = TEXTS[playNum];
+        divLength.textContent = LENGTHS[playNum];
         AUDIO.play();
     }
 };

@@ -9,12 +9,16 @@
 </head>
 <body>
     <div class="container">
-        <div class="player">
+        <div class="player" id="play">
             <div class="album-cover cover" id="cover">
                 <img class="album-cover cover" src="./assets/images/prime-circle.jpg" alt="disturbed">
             </div>
-            <h1 class="song">Pretty Like The Sun</h1>
-            <p class="singer">Prime Circle</p>
+            <div class="title" id="title">
+                <p class="song">Pretty Like The Sun</p>
+            </div>
+            <div class="text" id="text">
+                <p class="singer" id="singer">Prime Circle</p>
+            </div>
             <!--  -->
             <div class="audio-player-wrapper">
                 <div class="timebar">
@@ -22,7 +26,7 @@
                 </div>
                 <div class="duration">
                     <div class="current">0:00</div>
-                    <div class="length">3:32</div>
+                    <div class="length" id="length"><p>3:32</p></div>
                   </div>
                 <div class="controls">
                     <div class="backward"></div>
