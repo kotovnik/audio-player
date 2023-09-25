@@ -1,27 +1,69 @@
 "use strict";
 const PLAY = document.querySelector('.play-btn');
-// const PAUSE = document.querySelector('.pause-btn');
+const BACKWARD = document.querySelector('.backward');
+const FORWARD = document.querySelector('.forward');
 const AUDIO = new Audio();
 
 let isPlay = false;
+let playNum = 0;
+const SONG1 = "./assets/songs/Prime_Circle-Pretty_Like_the_Sun.mp3";
+const SONG2 = "./assets/songs/Disturbed-Uninvited_Guest.mp3";
+const SONG3 = "./assets/songs/Rachel-Hardy_Jenny-Of-Oldstones.mp3";
+
+let SONGS = [SONG1, SONG2, SONG3];
 
 function playAudio() {
-    AUDIO.src = "./assets/songs/Prime_Circle-Pretty_Like_the_Sun.mp3";
+    AUDIO.src = SONGS[playNum];
     if (!isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.play();
         isPlay = true;
-        // PLAY.classList.add('pause');
+        PLAY.classList.add('pause');
     } else {
         AUDIO.pause();
         isPlay = false;
-        // PLAY.classList.remove('pause');
+        PLAY.classList.remove('pause');
     }
 };
 
-function togglePlayPause() {
-    PLAY.classList.toggle('pause');
-}
+// function togglePlayPause() {
+//     PLAY.classList.toggle('pause');
+// }
 PLAY.addEventListener('click', playAudio);
-PLAY.addEventListener('click', togglePlayPause);
+// PLAY.addEventListener('click', togglePlayPause);
+BACKWARD.addEventListener('click', playPrev);
+FORWARD.addEventListener('click', playNext);
+
+function playNext() {
+    if (playNum === SONGS.length - 1) {
+        playNum = 0;
+    } else {
+        playNum = playNum + 1;
+    }
+    // playAudio();
+    if (!isPlay) {
+        AUDIO.currentTime = 0;
+        AUDIO.src = SONGS[playNum];
+    } else if (isPlay) {
+        AUDIO.currentTime = 0;
+        AUDIO.src = SONGS[playNum];
+        AUDIO.play();
+    }
+}
+function playPrev() {
+    if (playNum === 0) {
+        playNum = 2;
+    } else {
+        playNum = playNum - 1;
+    }
+    // playAudio();
+    if (!isPlay) {
+        AUDIO.currentTime = 0;
+        AUDIO.src = SONGS[playNum];
+    } else if (isPlay) {
+        AUDIO.currentTime = 0;
+        AUDIO.src = SONGS[playNum];
+        AUDIO.play();
+    }
+}
 

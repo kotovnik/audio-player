@@ -22,6 +22,10 @@ body,
     padding-bottom: 100px;
     padding-top: 35%;
 }
+.controls {
+    display: flex;
+    flex-direction: row;
+}
 .play-btn {
     background-repeat: no-repeat;
     background-size: contain;
@@ -34,11 +38,26 @@ body,
     background-repeat: no-repeat;
     background-size: contain;
     background-image: url(./assets/icons/pause.png);
-    background-color: blueviolet;
+    background-color: blue;
     width: 50px;
     height: 50px;
 }
-
+.backward {
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(./assets/icons/backward.png);
+    background-color: coral;
+    width: 50px;
+    height: 50px;
+}
+.forward {
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(./assets/icons/forward.png);
+    background-color: darkgreen;
+    width: 50px;
+    height: 50px;
+}
 /* FOOTER */
 .footer {
     display: flex;
