@@ -2,7 +2,13 @@
 const PLAY = document.querySelector('.play-btn');
 const BACKWARD = document.querySelector('.backward');
 const FORWARD = document.querySelector('.forward');
+// const IMAGE = document.querySelector('.cover');
 const AUDIO = new Audio();
+const COVER = new Image(400, 400);
+
+// const myImage = new Image(400, 400);
+// myImage.src = "./assets/songs/Prime_Circle-Pretty_Like_the_Sun.mp3";
+
 
 let isPlay = false;
 let playNum = 0;
@@ -10,7 +16,12 @@ const SONG1 = "./assets/songs/Prime_Circle-Pretty_Like_the_Sun.mp3";
 const SONG2 = "./assets/songs/Disturbed-Uninvited_Guest.mp3";
 const SONG3 = "./assets/songs/Rachel-Hardy_Jenny-Of-Oldstones.mp3";
 
+// const COVER1 = './assets/images/prime-circle.jpg';
+// const COVER2 = './assets/images/disturbed.jpg';
+// const COVER3 = './assets/images/rachel-hardy.jpg';
+
 let SONGS = [SONG1, SONG2, SONG3];
+// let COVERS = [COVER1, COVER2, COVER3];
 
 function playAudio() {
     AUDIO.src = SONGS[playNum];
@@ -44,9 +55,13 @@ function playNext() {
     if (!isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
+        // COVER.src = COVERS[playNum];
+        // document.body.appendChild(COVER.src);
     } else if (isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
+        // COVER.src = COVERS[playNum];
+        // document.body.appendChild(COVER.src);
         AUDIO.play();
     }
 }
@@ -60,9 +75,11 @@ function playPrev() {
     if (!isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
+        // COVER.src = COVERS[playNum];
     } else if (isPlay) {
         AUDIO.currentTime = 0;
         AUDIO.src = SONGS[playNum];
+        // COVER.src = COVERS[playNum];
         AUDIO.play();
     }
 }
