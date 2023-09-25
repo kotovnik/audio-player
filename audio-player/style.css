@@ -9,21 +9,20 @@ html,
 body, 
 .container {
     height: 100%;
-    /* overflow: hidden; */
     width: 600px;
     margin: 0 auto;
 }
 .album-cover {
-    background-size: contain; 
+    /* background-size: contain;  */
     margin: 10px auto 20px;
     height: 400px;
     width: 400px;
     transition: 0.5s;
 }
-.cover {
+/* .cover {
     background-image: url(./assets/images/prime-circle.jpg);
-}
-/* !!!!!!!!! */
+} */
+
 .timebar {
     background: white;
     width: 90%;
@@ -41,12 +40,18 @@ body,
     height: 100%;
     transition: 0.2s;
 }
-/* &&&&&&&&&&& */
+.duration {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 50px;
+}
+
 .player {
     box-sizing: border-box;
     min-height: 100%;
     padding-bottom: 100px;
-    /* padding-top: 20%; */
+    padding-top: 5%;
 }
 .controls {
     display: flex;
