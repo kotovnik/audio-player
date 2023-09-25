@@ -138,7 +138,8 @@ body,
     margin-top: -80px;
     padding: 1% 5%;
 }
-.background-footer {
+.background-footer,
+.footer-link {
     background-color: rgb(66, 60, 69);
     opacity: 70%;
     color: #fff;
