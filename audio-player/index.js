@@ -97,5 +97,5 @@ setInterval(() => {
     audioPlayer.querySelector(".time .current").textContent = getTimeCodeFromNum(
         AUDIO.currentTime
     );
-  }, 500);
+}, 500);
 
