@@ -1,0 +1,167 @@
+* {
+    background-color: rgb(180, 143, 195);
+    color: #000000;
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+}
+html, 
+body, 
+.container {
+    height: 100%;
+    width: 600px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+.album-cover {
+    background-size: contain; 
+    border-radius: 10px;
+    box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.5);
+    margin: 0 auto 20px;
+    height: 350px;
+    width: 350px;
+    transition: 0.5s;
+}
+.title, 
+.text {
+    margin-left: 30px;
+}
+.title {
+    font-size: 1em;
+    font-weight: bold;
+}
+.timebar {
+    background: white;
+    width: 90%;
+    height: 20px;
+    position: relative;
+    cursor: pointer;
+    border-radius: 8px;
+    box-shadow: 0 0 15px 3px rgba(0, 0, 0, 0.5);
+    margin: 20px auto;
+}
+.progress {
+    background: rgba(57, 13, 74, 0.799);
+    border-radius: 9px;
+    width: 0%;
+    height: 100%;
+    transition: 0.2s;
+}
+.duration {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 50px;
+}
+
+.player {
+    box-sizing: border-box;
+    min-height: 100%;
+    padding-bottom: 80px;
+    /* padding-top: 5%; */
+}
+.controls {
+    display: flex;
+    width: 300px;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 auto 10px;
+}
+.play-btn {
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 50%;
+    background-image: url(./assets/icons/play.png);
+    width: 50px;
+    height: 50px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.play-btn:hover {
+    background-color: rgb(222, 177, 239);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.pause {
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 50%;
+    background-color: rgb(193, 135, 215);
+    background-image: url(./assets/icons/pause.png);
+    width: 50px;
+    height: 50px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.pause:hover {
+    background-color: rgb(173, 106, 200);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.backward {
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 50%;
+    background-image: url(./assets/icons/backward.png);
+    width: 50px;
+    height: 50px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.backward:hover {
+    background-color: rgb(222, 177, 239);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.forward {
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 50%;
+    background-image: url(./assets/icons/forward.png);
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+.forward:hover {
+    background-color: rgb(222, 177, 239);
+    transition: 0.5s;
+    cursor: pointer;
+}
+/* FOOTER */
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: bottom;
+    align-items: center;
+    height: 80px;
+    margin-top: -80px;
+    padding: 1% 5%;
+}
+.background-footer,
+.footer-link {
+    background-color: rgb(66, 60, 69);
+    opacity: 70%;
+    color: #fff;
+}
+.footer-github,
+.footer-year {
+    text-decoration: none;
+    font-size: 20px;
+}
+.footer-github:hover {
+    cursor: pointer;
+    color: rgb(159, 144, 167);
+    transition: 0.5s;
+}
+#rss {
+    fill: #fff;
+    background-color:rgb(66, 60, 69);
+    width: 100px;
+    transition: 0.5s;
+}
+#rss:hover {
+    cursor: pointer;
+    fill: rgb(159, 144, 167);
+    transition: 0.5s;
+}
